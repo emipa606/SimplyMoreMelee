@@ -12,35 +12,89 @@
     <li>1.4</li>
     <li>1.5</li>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
-  <modDependencies>
-    <li>
-      <packageId>jecrell.jecstools</packageId>
-      <displayName>JecsTools</displayName>
-      <steamWorkshopUrl>steam://url/CommunityFilePage/932008009</steamWorkshopUrl>
-    </li>
-  </modDependencies>
+  <modDependenciesByVersion>
+    <v1.0>
+      <li>
+        <packageId>jecrell.jecstools</packageId>
+        <displayName>JecsTools</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/3524247750</steamWorkshopUrl>
+      </li>
+    </v1.0>
+    <v1.1>
+      <li>
+        <packageId>jecrell.jecstools</packageId>
+        <displayName>JecsTools</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/3524247750</steamWorkshopUrl>
+      </li>
+    </v1.1>
+    <v1.2>
+      <li>
+        <packageId>jecrell.jecstools</packageId>
+        <displayName>JecsTools</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/3524247750</steamWorkshopUrl>
+      </li>
+    </v1.2>
+    <v1.3>
+      <li>
+        <packageId>jecrell.jecstools</packageId>
+        <displayName>JecsTools</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/3524247750</steamWorkshopUrl>
+      </li>
+    </v1.3>
+    <v1.4>
+      <li>
+        <packageId>jecrell.jecstools</packageId>
+        <displayName>JecsTools</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/3524247750</steamWorkshopUrl>
+      </li>
+    </v1.4>
+    <v1.5>
+      <li>
+        <packageId>jecrell.jecstools</packageId>
+        <displayName>JecsTools</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/3524247750</steamWorkshopUrl>
+      </li>
+    </v1.5>
+    <v1.6>
+      <li>
+        <packageId>jecrell.jecstools</packageId>
+        <displayName>JecsTools</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/3524247750</steamWorkshopUrl>
+      </li>
+    </v1.6>
+    <v1.7>
+      <li>
+        <packageId>brrainz.harmony</packageId>
+        <displayName>Harmony</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+        <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+      </li>
+    </v1.7>
+  </modDependenciesByVersion>
   <loadAfter>
+    <li>brrainz.harmony</li>
     <li>jecrell.jecstools</li>
   </loadAfter>
-  <description>[img]https://i.imgur.com/buuPQel.png[/img]
+  <description>[img]https://img.litet.net/logos/Info.png[/img]
 Update of Rottweilers mod
 https://steamcommunity.com/sharedfiles/filedetails/?id=1873462256
 
-[img]https://i.imgur.com/pufA0kM.png[/img]
+[img]https://img.litet.net/logos/Notice.png[/img]
 
 [table]
     [tr]
-        [td][url=https://discord.gg/h5TY6DA][img]https://i.imgur.com/zdzzBrc.png[/img][/url][/td]
-        [td][url=https://github.com/emipa606/SimplyMoreMelee][img]https://i.imgur.com/kTkpTOE.png[/img][/url][/td]
+        [td][url=https://discord.gg/h5TY6DA][img]https://img.litet.net/logos/Discord.png[/img][/url][/td]
+        [td][url=https://github.com/emipa606/SimplyMoreMelee][img]https://img.litet.net/logos/Github.png[/img][/url][/td]
     [/tr]
     [tr]
-        [td][img]https://i.imgur.com/WjDSfUn.png[/img][/td]
-        [td][img]https://i.imgur.com/Be8E2qJ.png[/img][/td]
+        [td][img]https://img.litet.net/logos/SafeToAdd.png[/img][/td]
+        [td][img]https://img.litet.net/logos/RemoveMayWork.png[/img][/td]
     [/tr]
 [/table]
 	
-[img]https://i.imgur.com/Z4GOv8H.png[/img]
+[img]https://img.litet.net/logos/OriginalDescription.png[/img]
 Did you know that there are only SEVEN melee weapons in vanilla rimworld? That's a criminally low amount! Muh weapon diversity! :(
 
 Introducing Simply More Melee! Does what it says on the tin! Simply More Melee is a mod meant to diversify and expand upon the vanilla melee weapons list. It does this by adding 33 new melee weapons, spread across the tech tree! Some weapons even have special effects, like the mallet buffing smithing speed! SMM is intended to seamlessly integrate with vanilla, meaning no new research or crafting tables, and all of the weapons will spawn on vendors and pawns!
@@ -58,17 +112,17 @@ Should be compatible with everything. The only problem you'll have is if weapons
 Combat Extended now has an integrated patch for SMM. Simply use this version and everything should work fine.
 
 Ludeon Forums link : https://ludeon.com/forums/index.php?topic=49574.0
-[img]https://i.imgur.com/PwoNOj4.png[/img]
+[img]https://img.litet.net/logos/ReportingIssues.png[/img]
 [list]
 [*] See if the the error persists if you just have this mod and its requirements active.
 [*] If not, try adding your other mods until it happens again.
-[*] Post your error-log using the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404]Log Uploader[/url] or the standalone [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404]Uploader[/url] and command Ctrl+F12
+[*] Always post your log using the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404]Log Uploader[/url]
 [*] For best support, please use the Discord-channel for error-reporting.
 [*] Do not report errors by making a discussion-thread, I get no notification of that.
 [*] If you have the solution for a problem, please post it to the GitHub repository.
 [*] Use [url=https://github.com/RimSort/RimSort/releases/latest]RimSort[/url] to sort your mods
 [/list] 
 
-[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/2571292363][img]https://img.shields.io/github/v/release/emipa606/SimplyMoreMelee?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | tags:  melee,  diversity</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.6.0</modVersion>
+[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/2571292363][img]https://img.shields.io/github/v/release/emipa606/SimplyMoreMelee?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | diversity, melee</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.7.0</modVersion>
 </ModMetaData>

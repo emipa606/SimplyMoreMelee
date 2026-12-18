@@ -1,13 +1,13 @@
 # [Simply More Melee (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2571292363)
 
-![Image](https://i.imgur.com/buuPQel.png)
+![Image](https://img.litet.net/logos/Info.png)
 
 Update of Rottweilers mod
 https://steamcommunity.com/sharedfiles/filedetails/?id=1873462256
 
-![Image](https://i.imgur.com/pufA0kM.png)
+![Image](https://img.litet.net/logos/Notice.png)
 	
-![Image](https://i.imgur.com/Z4GOv8H.png)
+![Image](https://img.litet.net/logos/OriginalDescription.png)
 
 Did you know that there are only SEVEN melee weapons in vanilla rimworld? That's a criminally low amount! Muh weapon diversity! :(
 
@@ -26,13 +26,13 @@ Should be compatible with everything. The only problem you'll have is if weapons
 Combat Extended now has an integrated patch for SMM. Simply use this version and everything should work fine.
 
 Ludeon Forums link : https://ludeon.com/forums/index.php?topic=49574.0
-![Image](https://i.imgur.com/PwoNOj4.png)
+![Image](https://img.litet.net/logos/ReportingIssues.png)
 
 
 
 -  See if the the error persists if you just have this mod and its requirements active.
 -  If not, try adding your other mods until it happens again.
--  Post your error-log using the [Log Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404) or the standalone [Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404) and command Ctrl+F12
+-  Always post your log using the [Log Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404)
 -  For best support, please use the Discord-channel for error-reporting.
 -  Do not report errors by making a discussion-thread, I get no notification of that.
 -  If you have the solution for a problem, please post it to the GitHub repository.
@@ -40,4 +40,4 @@ Ludeon Forums link : https://ludeon.com/forums/index.php?topic=49574.0
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/SimplyMoreMelee?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2571292363) | tags:  melee,  diversity
+[![Image](https://img.shields.io/github/v/release/emipa606/SimplyMoreMelee?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2571292363) | diversity, melee
